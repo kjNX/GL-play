@@ -24,6 +24,7 @@ add_executable(basic basic.cpp
         Program.cpp
         Program.hpp
         Vec2.hpp
+        Vec3.hpp
         Generate.cpp
         Generate.hpp)
 target_link_libraries(basic glfw glad.o)

@@ -22,3 +22,16 @@ Program::Program(const Shader& vertex, const Shader& fragment) : m_program{glCre
 Program::~Program() { glDeleteProgram(m_program); }
 
 void Program::useProgram() const { glUseProgram(m_program); }
+
+void Program::set(const char* const& key, const int& value) const
+{ glUniform1i(glGetUniformLocation(m_program, key), value); }
+
+void Program::set(const char* const& key, const float& value) const
+{ glUniform1f(glGetUniformLocation(m_program, key), value); }
+
+void Program::set(const char* const& key, const bool& value) const
+{ glUniform1i(glGetUniformLocation(m_program, key), value); }
+
+void Program::set(const char* const& key, const unsigned& value) const
+{ glUniform1ui(glGetUniformLocation(m_program, key), value); }
+

@@ -14,6 +14,12 @@ public:
     ~Program();
 
     void useProgram() const;
+
+    void set(const char* const& key, const int& value) const;
+    void set(const char* const& key, const float& value) const;
+    void set(const char* const& key, const bool& value) const;
+    void set(const char* const& key, const unsigned& value) const;
+    void set(const char* const& key, const double& value);
 };
 
 
