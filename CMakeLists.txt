@@ -28,3 +28,14 @@ add_executable(basic basic.cpp
         Generate.cpp
         Generate.hpp)
 target_link_libraries(basic glfw glad.o)
+add_executable(parabolic parabolic.cpp
+        Shader.cpp
+        Shader.hpp
+        Program.cpp
+        Program.hpp
+        Vec2.hpp
+        Vec3.hpp
+        Generate.cpp
+        Generate.hpp)
+
+target_link_libraries(parabolic glfw glad.o)
